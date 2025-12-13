@@ -4,7 +4,7 @@ This repository documents my hands-on learning journey in AWS and cloud computin
 
 ## What I'm Learning
 - Linux fundamentals
-- AWS core services (EC2, IAM, S3, VPC)
+- AWS core services 
 - Cloud basics
 - SSH & server management
 - Beginner DevOps concepts
